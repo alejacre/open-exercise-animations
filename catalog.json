@@ -1,0 +1,764 @@
+{
+ "license": "CC0-1.0",
+ "count": 44,
+ "width": 640,
+ "height": 360,
+ "exercises": [
+  {
+   "id": "barbell-back-squat",
+   "name": "Barbell Back Squat",
+   "name_es": "Sentadilla con barra",
+   "equipment": [
+    "barbell",
+    "rack"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/barbell-back-squat.mp4",
+   "gif": "media/barbell-back-squat.gif",
+   "poster": "media/barbell-back-squat.jpg"
+  },
+  {
+   "id": "barbell-bench-press",
+   "name": "Barbell Bench Press",
+   "name_es": "Press banca",
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "chest"
+   ],
+   "secondary_muscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "video": "media/barbell-bench-press.mp4",
+   "gif": "media/barbell-bench-press.gif",
+   "poster": "media/barbell-bench-press.jpg"
+  },
+  {
+   "id": "barbell-romanian-deadlift",
+   "name": "Barbell Romanian Deadlift",
+   "name_es": "Peso muerto rumano",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "lower back"
+   ],
+   "video": "media/barbell-romanian-deadlift.mp4",
+   "gif": "media/barbell-romanian-deadlift.gif",
+   "poster": "media/barbell-romanian-deadlift.jpg"
+  },
+  {
+   "id": "barbell-overhead-press",
+   "name": "Barbell Overhead Press",
+   "name_es": "Press militar",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "shoulders"
+   ],
+   "secondary_muscles": [
+    "triceps"
+   ],
+   "video": "media/barbell-overhead-press.mp4",
+   "gif": "media/barbell-overhead-press.gif",
+   "poster": "media/barbell-overhead-press.jpg"
+  },
+  {
+   "id": "barbell-deadlift",
+   "name": "Barbell Deadlift",
+   "name_es": "Peso muerto",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary_muscles": [
+    "lower back",
+    "quadriceps",
+    "traps"
+   ],
+   "video": "media/barbell-deadlift.mp4",
+   "gif": "media/barbell-deadlift.gif",
+   "poster": "media/barbell-deadlift.jpg"
+  },
+  {
+   "id": "barbell-bent-over-row",
+   "name": "Barbell Bent-Over Row",
+   "name_es": "Remo con barra",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "back"
+   ],
+   "secondary_muscles": [
+    "biceps",
+    "rear shoulders",
+    "traps"
+   ],
+   "video": "media/barbell-bent-over-row.mp4",
+   "gif": "media/barbell-bent-over-row.gif",
+   "poster": "media/barbell-bent-over-row.jpg"
+  },
+  {
+   "id": "barbell-good-morning",
+   "name": "Barbell Good Morning",
+   "name_es": "Buenos días con barra",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "lower back"
+   ],
+   "video": "media/barbell-good-morning.mp4",
+   "gif": "media/barbell-good-morning.gif",
+   "poster": "media/barbell-good-morning.jpg"
+  },
+  {
+   "id": "barbell-hip-thrust",
+   "name": "Barbell Hip Thrust",
+   "name_es": "Hip thrust con barra",
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/barbell-hip-thrust.mp4",
+   "gif": "media/barbell-hip-thrust.gif",
+   "poster": "media/barbell-hip-thrust.jpg"
+  },
+  {
+   "id": "barbell-curl",
+   "name": "Barbell Curl",
+   "name_es": "Curl con barra",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "biceps"
+   ],
+   "secondary_muscles": [
+    "forearms"
+   ],
+   "video": "media/barbell-curl.mp4",
+   "gif": "media/barbell-curl.gif",
+   "poster": "media/barbell-curl.jpg"
+  },
+  {
+   "id": "barbell-upright-row",
+   "name": "Barbell Upright Row",
+   "name_es": "Remo al mentón",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "shoulders",
+    "traps"
+   ],
+   "secondary_muscles": [
+    "biceps"
+   ],
+   "video": "media/barbell-upright-row.mp4",
+   "gif": "media/barbell-upright-row.gif",
+   "poster": "media/barbell-upright-row.jpg"
+  },
+  {
+   "id": "barbell-skullcrusher",
+   "name": "Barbell Skullcrusher",
+   "name_es": "Press francés tumbado",
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "triceps"
+   ],
+   "secondary_muscles": [],
+   "video": "media/barbell-skullcrusher.mp4",
+   "gif": "media/barbell-skullcrusher.gif",
+   "poster": "media/barbell-skullcrusher.jpg"
+  },
+  {
+   "id": "barbell-overhead-triceps-extension",
+   "name": "Barbell Overhead Triceps Extension",
+   "name_es": "Extensión de tríceps sobre la cabeza",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "triceps"
+   ],
+   "secondary_muscles": [],
+   "video": "media/barbell-overhead-triceps-extension.mp4",
+   "gif": "media/barbell-overhead-triceps-extension.gif",
+   "poster": "media/barbell-overhead-triceps-extension.jpg"
+  },
+  {
+   "id": "barbell-close-grip-bench-press",
+   "name": "Close-Grip Bench Press",
+   "name_es": "Press banca agarre cerrado",
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "triceps"
+   ],
+   "secondary_muscles": [
+    "chest",
+    "shoulders"
+   ],
+   "video": "media/barbell-close-grip-bench-press.mp4",
+   "gif": "media/barbell-close-grip-bench-press.gif",
+   "poster": "media/barbell-close-grip-bench-press.jpg"
+  },
+  {
+   "id": "dumbbell-one-arm-row",
+   "name": "One-Arm Dumbbell Row",
+   "name_es": "Remo con mancuerna a una mano",
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "back"
+   ],
+   "secondary_muscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "video": "media/dumbbell-one-arm-row.mp4",
+   "gif": "media/dumbbell-one-arm-row.gif",
+   "poster": "media/dumbbell-one-arm-row.jpg"
+  },
+  {
+   "id": "dumbbell-forward-lunge",
+   "name": "Dumbbell Forward Lunge",
+   "name_es": "Zancada con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/dumbbell-forward-lunge.mp4",
+   "gif": "media/dumbbell-forward-lunge.gif",
+   "poster": "media/dumbbell-forward-lunge.jpg"
+  },
+  {
+   "id": "dumbbell-bench-press",
+   "name": "Dumbbell Bench Press",
+   "name_es": "Press banca con mancuernas",
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "chest"
+   ],
+   "secondary_muscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "video": "media/dumbbell-bench-press.mp4",
+   "gif": "media/dumbbell-bench-press.gif",
+   "poster": "media/dumbbell-bench-press.jpg"
+  },
+  {
+   "id": "dumbbell-fly",
+   "name": "Dumbbell Fly",
+   "name_es": "Aperturas con mancuernas",
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "chest"
+   ],
+   "secondary_muscles": [
+    "shoulders"
+   ],
+   "video": "media/dumbbell-fly.mp4",
+   "gif": "media/dumbbell-fly.gif",
+   "poster": "media/dumbbell-fly.jpg"
+  },
+  {
+   "id": "dumbbell-incline-press",
+   "name": "Dumbbell Incline Press",
+   "name_es": "Press inclinado con mancuernas",
+   "equipment": [
+    "dumbbell",
+    "incline bench"
+   ],
+   "primary_muscles": [
+    "chest"
+   ],
+   "secondary_muscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "video": "media/dumbbell-incline-press.mp4",
+   "gif": "media/dumbbell-incline-press.gif",
+   "poster": "media/dumbbell-incline-press.jpg"
+  },
+  {
+   "id": "dumbbell-shoulder-press",
+   "name": "Dumbbell Shoulder Press",
+   "name_es": "Press de hombro con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "shoulders"
+   ],
+   "secondary_muscles": [
+    "triceps"
+   ],
+   "video": "media/dumbbell-shoulder-press.mp4",
+   "gif": "media/dumbbell-shoulder-press.gif",
+   "poster": "media/dumbbell-shoulder-press.jpg"
+  },
+  {
+   "id": "dumbbell-lateral-raise",
+   "name": "Dumbbell Lateral Raise",
+   "name_es": "Elevaciones laterales",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "shoulders"
+   ],
+   "secondary_muscles": [
+    "traps"
+   ],
+   "video": "media/dumbbell-lateral-raise.mp4",
+   "gif": "media/dumbbell-lateral-raise.gif",
+   "poster": "media/dumbbell-lateral-raise.jpg"
+  },
+  {
+   "id": "dumbbell-front-raise",
+   "name": "Dumbbell Front Raise",
+   "name_es": "Elevaciones frontales",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "shoulders"
+   ],
+   "secondary_muscles": [],
+   "video": "media/dumbbell-front-raise.mp4",
+   "gif": "media/dumbbell-front-raise.gif",
+   "poster": "media/dumbbell-front-raise.jpg"
+  },
+  {
+   "id": "dumbbell-rear-delt-fly",
+   "name": "Dumbbell Rear Delt Fly",
+   "name_es": "Pájaros con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "rear shoulders"
+   ],
+   "secondary_muscles": [
+    "traps",
+    "back"
+   ],
+   "video": "media/dumbbell-rear-delt-fly.mp4",
+   "gif": "media/dumbbell-rear-delt-fly.gif",
+   "poster": "media/dumbbell-rear-delt-fly.jpg"
+  },
+  {
+   "id": "dumbbell-curl",
+   "name": "Dumbbell Curl",
+   "name_es": "Curl con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "biceps"
+   ],
+   "secondary_muscles": [
+    "forearms"
+   ],
+   "video": "media/dumbbell-curl.mp4",
+   "gif": "media/dumbbell-curl.gif",
+   "poster": "media/dumbbell-curl.jpg"
+  },
+  {
+   "id": "dumbbell-hammer-curl",
+   "name": "Dumbbell Hammer Curl",
+   "name_es": "Curl martillo",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "biceps"
+   ],
+   "secondary_muscles": [
+    "forearms"
+   ],
+   "video": "media/dumbbell-hammer-curl.mp4",
+   "gif": "media/dumbbell-hammer-curl.gif",
+   "poster": "media/dumbbell-hammer-curl.jpg"
+  },
+  {
+   "id": "dumbbell-goblet-squat",
+   "name": "Dumbbell Goblet Squat",
+   "name_es": "Sentadilla goblet",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/dumbbell-goblet-squat.mp4",
+   "gif": "media/dumbbell-goblet-squat.gif",
+   "poster": "media/dumbbell-goblet-squat.jpg"
+  },
+  {
+   "id": "dumbbell-sumo-squat",
+   "name": "Dumbbell Sumo Squat",
+   "name_es": "Sentadilla sumo",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/dumbbell-sumo-squat.mp4",
+   "gif": "media/dumbbell-sumo-squat.gif",
+   "poster": "media/dumbbell-sumo-squat.jpg"
+  },
+  {
+   "id": "dumbbell-romanian-deadlift",
+   "name": "Dumbbell Romanian Deadlift",
+   "name_es": "Peso muerto rumano con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "lower back"
+   ],
+   "video": "media/dumbbell-romanian-deadlift.mp4",
+   "gif": "media/dumbbell-romanian-deadlift.gif",
+   "poster": "media/dumbbell-romanian-deadlift.jpg"
+  },
+  {
+   "id": "dumbbell-bent-over-row",
+   "name": "Dumbbell Bent-Over Row",
+   "name_es": "Remo inclinado con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "back"
+   ],
+   "secondary_muscles": [
+    "biceps",
+    "rear shoulders"
+   ],
+   "video": "media/dumbbell-bent-over-row.mp4",
+   "gif": "media/dumbbell-bent-over-row.gif",
+   "poster": "media/dumbbell-bent-over-row.jpg"
+  },
+  {
+   "id": "dumbbell-shrug",
+   "name": "Dumbbell Shrug",
+   "name_es": "Encogimientos con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "traps"
+   ],
+   "secondary_muscles": [],
+   "video": "media/dumbbell-shrug.mp4",
+   "gif": "media/dumbbell-shrug.gif",
+   "poster": "media/dumbbell-shrug.jpg"
+  },
+  {
+   "id": "dumbbell-calf-raise",
+   "name": "Dumbbell Calf Raise",
+   "name_es": "Elevación de talones",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "calves"
+   ],
+   "secondary_muscles": [],
+   "video": "media/dumbbell-calf-raise.mp4",
+   "gif": "media/dumbbell-calf-raise.gif",
+   "poster": "media/dumbbell-calf-raise.jpg"
+  },
+  {
+   "id": "dumbbell-reverse-lunge",
+   "name": "Dumbbell Reverse Lunge",
+   "name_es": "Zancada atrás con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/dumbbell-reverse-lunge.mp4",
+   "gif": "media/dumbbell-reverse-lunge.gif",
+   "poster": "media/dumbbell-reverse-lunge.jpg"
+  },
+  {
+   "id": "dumbbell-bulgarian-split-squat",
+   "name": "Bulgarian Split Squat",
+   "name_es": "Sentadilla búlgara",
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/dumbbell-bulgarian-split-squat.mp4",
+   "gif": "media/dumbbell-bulgarian-split-squat.gif",
+   "poster": "media/dumbbell-bulgarian-split-squat.jpg"
+  },
+  {
+   "id": "front-plank",
+   "name": "Front Plank",
+   "name_es": "Plancha",
+   "equipment": [],
+   "primary_muscles": [
+    "abs"
+   ],
+   "secondary_muscles": [
+    "shoulders"
+   ],
+   "video": "media/front-plank.mp4",
+   "gif": "media/front-plank.gif",
+   "poster": "media/front-plank.jpg"
+  },
+  {
+   "id": "pull-up",
+   "name": "Pull-Up",
+   "name_es": "Dominadas",
+   "equipment": [
+    "pull-up bar"
+   ],
+   "primary_muscles": [
+    "back"
+   ],
+   "secondary_muscles": [
+    "biceps"
+   ],
+   "video": "media/pull-up.mp4",
+   "gif": "media/pull-up.gif",
+   "poster": "media/pull-up.jpg"
+  },
+  {
+   "id": "chin-up",
+   "name": "Chin-Up",
+   "name_es": "Dominadas supinas",
+   "equipment": [
+    "pull-up bar"
+   ],
+   "primary_muscles": [
+    "back",
+    "biceps"
+   ],
+   "secondary_muscles": [],
+   "video": "media/chin-up.mp4",
+   "gif": "media/chin-up.gif",
+   "poster": "media/chin-up.jpg"
+  },
+  {
+   "id": "hanging-knee-raise",
+   "name": "Hanging Knee Raise",
+   "name_es": "Elevación de rodillas colgado",
+   "equipment": [
+    "pull-up bar"
+   ],
+   "primary_muscles": [
+    "abs"
+   ],
+   "secondary_muscles": [
+    "quadriceps"
+   ],
+   "video": "media/hanging-knee-raise.mp4",
+   "gif": "media/hanging-knee-raise.gif",
+   "poster": "media/hanging-knee-raise.jpg"
+  },
+  {
+   "id": "bodyweight-squat",
+   "name": "Bodyweight Squat",
+   "name_es": "Sentadilla sin peso",
+   "equipment": [],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/bodyweight-squat.mp4",
+   "gif": "media/bodyweight-squat.gif",
+   "poster": "media/bodyweight-squat.jpg"
+  },
+  {
+   "id": "push-up",
+   "name": "Push-Up",
+   "name_es": "Flexiones",
+   "equipment": [],
+   "primary_muscles": [
+    "chest"
+   ],
+   "secondary_muscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "video": "media/push-up.mp4",
+   "gif": "media/push-up.gif",
+   "poster": "media/push-up.jpg"
+  },
+  {
+   "id": "mountain-climber",
+   "name": "Mountain Climber",
+   "name_es": "Escalador",
+   "equipment": [],
+   "primary_muscles": [
+    "abs"
+   ],
+   "secondary_muscles": [
+    "quadriceps",
+    "shoulders"
+   ],
+   "video": "media/mountain-climber.mp4",
+   "gif": "media/mountain-climber.gif",
+   "poster": "media/mountain-climber.jpg"
+  },
+  {
+   "id": "superman",
+   "name": "Superman",
+   "name_es": "Superman",
+   "equipment": [],
+   "primary_muscles": [
+    "lower back",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/superman.mp4",
+   "gif": "media/superman.gif",
+   "poster": "media/superman.jpg"
+  },
+  {
+   "id": "reach-crunch",
+   "name": "Reach Crunch",
+   "name_es": "Crunch con brazos estirados",
+   "equipment": [],
+   "primary_muscles": [
+    "abs"
+   ],
+   "secondary_muscles": [],
+   "video": "media/reach-crunch.mp4",
+   "gif": "media/reach-crunch.gif",
+   "poster": "media/reach-crunch.jpg"
+  },
+  {
+   "id": "lying-leg-raise",
+   "name": "Lying Leg Raise",
+   "name_es": "Elevación de piernas tumbado",
+   "equipment": [],
+   "primary_muscles": [
+    "abs"
+   ],
+   "secondary_muscles": [
+    "quadriceps"
+   ],
+   "video": "media/lying-leg-raise.mp4",
+   "gif": "media/lying-leg-raise.gif",
+   "poster": "media/lying-leg-raise.jpg"
+  },
+  {
+   "id": "glute-bridge",
+   "name": "Glute Bridge",
+   "name_es": "Puente de glúteo",
+   "equipment": [],
+   "primary_muscles": [
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/glute-bridge.mp4",
+   "gif": "media/glute-bridge.gif",
+   "poster": "media/glute-bridge.jpg"
+  },
+  {
+   "id": "bench-dip",
+   "name": "Bench Dip",
+   "name_es": "Fondos en banco",
+   "equipment": [
+    "bench"
+   ],
+   "primary_muscles": [
+    "triceps"
+   ],
+   "secondary_muscles": [
+    "chest",
+    "shoulders"
+   ],
+   "video": "media/bench-dip.mp4",
+   "gif": "media/bench-dip.gif",
+   "poster": "media/bench-dip.jpg"
+  }
+ ]
+}
