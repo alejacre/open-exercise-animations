@@ -6,7 +6,7 @@ C=json.load(open("build/meta.json"))
 def enc(e):
     k=e["id"];hold=3
     seq=list(range(30))+[29]*hold+list(range(28,0,-1))+[0]*hold
-    open(f"build/{k}.txt","w").write("".join(f"file '{k}/f{i:03d}.png'\nduration 0.05\n" for i in seq))
+    open(f"build/{k}.txt","w").write("".join(f"file 'frames/{k}/f{i:03d}.png'\nduration 0.05\n" for i in seq))
     subprocess.run([*ff,"-f","lavfi","-i",f"color={BG}:s=640x360:r=20","-f","concat","-i",f"build/{k}.txt","-filter_complex","[1]fps=20[a];[0][a]overlay=shortest=1:format=auto,format=yuv420p","-c:v","libx264","-crf","20","-preset","slow","-movflags","+faststart",f"media/{k}.mp4"],check=True)
     subprocess.run([*ff,"-i",f"media/{k}.mp4","-vf","fps=10,scale=320:-2:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=none",f"media/{k}.gif"],check=True)
     subprocess.run([*ff,"-ss","0.9","-i",f"media/{k}.mp4","-frames:v","1","-q:v","3",f"media/{k}.jpg"],check=True)

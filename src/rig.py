@@ -100,7 +100,7 @@ def pose(P):
             s=b[-1];A=P["arm"+s];hh=HAND[s];j=int(b[8]);f=int(b[6])
             c=A.get("curl",1)
             ax=hh["F"].col[0].cross(hh["p"]).normalized()
-            if f==1: ang=[10,30,40][j-1]*c;loc=Matrix.Rotation(math.radians(ang),3,ax)
+            if f==1: loc=Matrix.Rotation(math.radians([42,28,38][j-1]*c),3,(-hh["F"].col[1]).cross(hh["p"]).normalized())
             else: loc=Matrix.Rotation(math.radians([58,78,45][j-1]*c),3,ax)
             place(b,D[q]@loc)
         else: place(b,D[q])
@@ -162,51 +162,42 @@ def bench(cy,L=1.2,x=0,top=.44):
         y=cy+s*(L/2-.2);box((x,y,(top-.07)/2),(.06,.06,top-.07),STEEL);box((x,y,.02),(.46,.06,.04),STEEL)
     box((x,cy,.12),(.05,L-.4,.05),STEEL)
 
-def look(prim,sec):
+def look(prim,sec,level=2):
+    """sculpt the muscles and paint the working ones"""
+    import bmesh,muscles
+    if body.data.shape_keys: # keep the mixed shape, not the neutral base
+        k=body.shape_key_add(name="mix",from_mix=True);c=np.empty(len(body.data.vertices)*3);k.data.foreach_get("co",c)
+        body.shape_key_clear();body.data.vertices.foreach_set("co",c);body.data.update()
     me=body.data
-    import bmesh
     bm=bmesh.new();bm.from_mesh(me);bmesh.ops.remove_doubles(bm,verts=bm.verts,dist=1e-5);bm.to_mesh(me);bm.free()
-    for p in me.polygons:p.use_smooth=True
-    n0=len(me.vertices);c0=np.array([v.co for v in me.vertices]);ed=np.array([e.vertices[:] for e in me.edges]);dg=np.zeros(n0);np.add.at(dg,ed[:,0],1);np.add.at(dg,ed[:,1],1)
-    c=c0.copy()
-    for _ in range(40):
-        a=np.zeros_like(c);np.add.at(a,ed[:,0],c[ed[:,1]]);np.add.at(a,ed[:,1],c[ed[:,0]]);c=c+.6*(a/np.maximum(dg,1)[:,None]-c)
-    gg={g.index:g.name for g in body.vertex_groups};keep=np.zeros(n0)
-    for v in me.vertices:
-        for g in v.groups:
-            if gg[g.group].startswith(("upperleg","lowerleg01","spine","breast","clavicle","shoulder","upperarm","lowerarm01","pelvis","root")):keep[v.index]+=g.weight
-    d=(c0-c)*np.clip(keep,0,1)[:,None]*MUSCLE;ln=np.linalg.norm(d,axis=1,keepdims=True);d*=np.minimum(1,.022/np.maximum(ln,1e-9))
-    me.vertices.foreach_set("co",(c0+d).ravel());me.update()
     if me.has_custom_normals:
         bpy.context.view_layer.objects.active=body;bpy.ops.mesh.customdata_custom_splitnormals_clear()
-    gn={g.index:g.name for g in body.vertex_groups}
-    n=len(me.vertices);W={}
-    for v in me.vertices:
-        for g in v.groups:W.setdefault(gn[g.group].split(".")[0],np.zeros(n))[v.index]+=g.weight
-    g=lambda *k:np.clip(sum((W.get(a,np.zeros(n)) for a in k),np.zeros(n)),0,1)
-    co=np.array([v.co for v in me.vertices]);no=np.array([v.normal for v in me.vertices]);x,y,z=np.abs(co[:,0]),co[:,1],co[:,2]
-    st=lambda a,b,q:(lambda t:t*t*(3-2*t))(np.clip((q-a)/(b-a),0,1))
-    band=lambda a,b,q,f=.03:st(a-f,a+f,q)*(1-st(b-f,b+f,q))
-    fr=st(-.15,.45,-no[:,1]);bk=st(-.05,.5,no[:,1]);leg=g("upperleg01","upperleg02")
-    armw=g("upperarm01","upperarm02","lowerarm01")
-    M=dict(quads=leg*fr*band(.535,.87,z,.03),hams=leg*bk*band(.53,.79,z,.04),glutes=bk*band(.80,.985,z,.03)*(1-st(.17,.2,x))*st(-.0,.03,y),
-     chest=fr*band(1.235,1.385,z,.022)*(1-st(.15,.2,x))*st(.004,.018,x)*(1-armw),
-     delts=np.clip(g("shoulder01","upperarm01")*1.3,0,1)*st(.13,.18,x)*band(1.27,1.46,z,.03),
-     tri=g("upperarm02")*bk*band(1.19,1.33,z,.03),bi=g("upperarm02")*fr*band(1.19,1.32,z,.03),
-     lats=bk*band(1.1,1.36,z,.04)*st(.02,.05,x)*(1-armw),lowback=bk*band(.98,1.14,z,.03)*(1-st(.09,.12,x)),
-     calves=g('lowerleg01','lowerleg02')*bk*band(.24,.45,z,.04),traps=bk*band(1.36,1.5,z,.03)*(1-st(.12,.16,x)),fore=g('lowerarm01','lowerarm02'),reardelt=np.clip(g('shoulder01','upperarm01')*1.3,0,1)*bk*st(.13,.18,x),
-     abs=fr*band(.98,1.225,z,.025)*(1-st(.1,.135,x)))
-    a=np.zeros(n)
-    for m in prim:a=np.maximum(a,M[m])
-    for m in sec:a=np.maximum(a,.42*M[m])
-    at=me.attributes.new("mus","FLOAT","POINT");at.data.foreach_set("value",a.astype(np.float32))
-    m=mat("skin",(.27,.285,.295),.5);nt=m.node_tree;b=nt.nodes["Principled BSDF"]
-    t=nt.nodes.new("ShaderNodeAttribute");t.attribute_name="mus"
-    r=nt.nodes.new("ShaderNodeMix");r.data_type="RGBA";r.inputs[6].default_value=(.27,.285,.295,1);r.inputs[7].default_value=(.72,.018,.015,1)
-    nt.links.new(t.outputs["Fac"],r.inputs[0]);ao=nt.nodes.new("ShaderNodeAmbientOcclusion");ao.inputs["Distance"].default_value=.07;ao.samples=8
-    pw=nt.nodes.new("ShaderNodeMath");pw.operation="POWER";pw.inputs[1].default_value=1.5;nt.links.new(ao.outputs["AO"],pw.inputs[0])
-    mu=nt.nodes.new("ShaderNodeMix");mu.data_type="RGBA";mu.blend_type="MULTIPLY";mu.inputs[0].default_value=.8;nt.links.new(r.outputs[2],mu.inputs[6]);nt.links.new(pw.outputs[0],mu.inputs[7]);nt.links.new(mu.outputs[2],b.inputs["Base Color"])
-    add(body,m);k=body.modifiers.new("s","SUBSURF");k.levels=1;k.render_levels=1
+    for m in list(body.modifiers):
+        if m.type=="ARMATURE":body.modifiers.remove(m)
+    k=body.modifiers.new("s","SUBSURF");k.levels=k.render_levels=level
+    bpy.context.view_layer.objects.active=body;body.select_set(True);bpy.ops.object.modifier_apply(modifier="s")
+    me=body.data;n=len(me.vertices);co=np.empty(n*3);me.vertices.foreach_get("co",co);co=co.reshape(-1,3);no=np.empty(n*3);me.vertices.foreach_get("normal",no);no=no.reshape(-1,3)
+    me.calc_loop_triangles();tr=np.empty(len(me.loop_triangles)*3,int);me.loop_triangles.foreach_get("vertices",tr)
+    new,who,mask,fib=muscles.sculpt(co,no,tr.reshape(-1,3).tolist())
+    me.vertices.foreach_set("co",new.ravel());me.update()
+    for p in me.polygons:p.use_smooth=True
+    act=np.array([1. if g in prim else .38 if g in sec else 0. for g,_,_ in muscles.M.values()]+[0.])
+    for nm,v in(("mus",act[who]*mask),("fib",fib),("mask",mask)):
+        at=me.attributes.new(nm,"FLOAT","POINT");at.data.foreach_set("value",v.astype(np.float32))
+    at=me.attributes.new("who","INT","POINT");at.data.foreach_set("value",who.astype(np.int32))
+    m=mat("skin",SKIN,.46);nt=m.node_tree;b=nt.nodes["Principled BSDF"];L=nt.links.new
+    def attr(x):
+        t=nt.nodes.new("ShaderNodeAttribute");t.attribute_name=x;return t.outputs["Fac"]
+    r=nt.nodes.new("ShaderNodeMix");r.data_type="RGBA";r.inputs[6].default_value=(*SKIN,1);r.inputs[7].default_value=(.72,.018,.015,1);L(attr("mus"),r.inputs[0])
+    ao=nt.nodes.new("ShaderNodeAmbientOcclusion");ao.inputs["Distance"].default_value=.035;ao.samples=8
+    pw=nt.nodes.new("ShaderNodeMath");pw.operation="POWER";pw.inputs[1].default_value=1.6;L(ao.outputs["AO"],pw.inputs[0])
+    mu=nt.nodes.new("ShaderNodeMix");mu.data_type="RGBA";mu.blend_type="MULTIPLY";mu.inputs[0].default_value=.85;L(r.outputs[2],mu.inputs[6]);L(pw.outputs[0],mu.inputs[7]);L(mu.outputs[2],b.inputs["Base Color"])
+    # fine fibres along each muscle
+    si=nt.nodes.new("ShaderNodeMath");si.operation="MULTIPLY";si.inputs[1].default_value=1100;L(attr("fib"),si.inputs[0])
+    sn=nt.nodes.new("ShaderNodeMath");sn.operation="SINE";L(si.outputs[0],sn.inputs[0])
+    mm=nt.nodes.new("ShaderNodeMath");mm.operation="MULTIPLY";L(sn.outputs[0],mm.inputs[0]);L(attr("mask"),mm.inputs[1])
+    bu=nt.nodes.new("ShaderNodeBump");bu.inputs["Strength"].default_value=.35;bu.inputs["Distance"].default_value=.0006;L(mm.outputs[0],bu.inputs["Height"]);L(bu.outputs["Normal"],b.inputs["Normal"])
+    add(body,m);k=body.modifiers.new("arm","ARMATURE");k.object=arm
 
 def studio(cam,at,lens=50,res=(640,360),spp=24):
     w=bpy.data.worlds.new("w");S.world=w;w.use_nodes=True;w.node_tree.nodes["Background"].inputs[0].default_value=(.93,.94,.94,1);w.node_tree.nodes["Background"].inputs[1].default_value=.32
@@ -230,7 +221,7 @@ def leg(s,x,y,z=None,pole=None,yaw=12,pitch=0,**k):
 def hand(s,at,h,pole,k=None,**o):
     g=1 if s=="L" else -1
     d=dict(at=V(at),h=V(h),k=V(k) if k else V((g,0,0)),pole=V(pole));d.update(o);return d
-MUSCLE=1.1
+SKIN=(.29,.31,.325)
 
 def bench_x(cy,L=1.1,top=.44):
     box((0,cy,top-.035),(L,.28,.07),PAD,.025)

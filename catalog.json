@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 44,
+ "count": 60,
  "width": 640,
  "height": 360,
  "exercises": [
@@ -21,7 +21,35 @@
    ],
    "video": "media/barbell-back-squat.mp4",
    "gif": "media/barbell-back-squat.gif",
-   "poster": "media/barbell-back-squat.jpg"
+   "poster": "media/barbell-back-squat.jpg",
+   "model": "3d/barbell-back-squat.glb",
+   "mistakes": [
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/barbell-back-squat--knees-in.glb"
+    },
+    {
+     "id": "heels-up",
+     "name": "Heels lifting",
+     "name_es": "Talones levantados",
+     "model": "3d/barbell-back-squat--heels-up.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.7,
+     1.35,
+     3.4
+    ],
+    "target": [
+     0,
+     0.9,
+     0
+    ],
+    "lens": 42
+   }
   },
   {
    "id": "barbell-bench-press",
@@ -40,7 +68,29 @@
    ],
    "video": "media/barbell-bench-press.mp4",
    "gif": "media/barbell-bench-press.gif",
-   "poster": "media/barbell-bench-press.jpg"
+   "poster": "media/barbell-bench-press.jpg",
+   "model": "3d/barbell-bench-press.glb",
+   "mistakes": [
+    {
+     "id": "elbows-flared",
+     "name": "Elbows flared",
+     "name_es": "Codos muy abiertos",
+     "model": "3d/barbell-bench-press--elbows-flared.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     1.75,
+     2.25,
+     3.0
+    ],
+    "target": [
+     0,
+     0.56,
+     -0.05
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "barbell-romanian-deadlift",
@@ -58,7 +108,29 @@
    ],
    "video": "media/barbell-romanian-deadlift.mp4",
    "gif": "media/barbell-romanian-deadlift.gif",
-   "poster": "media/barbell-romanian-deadlift.jpg"
+   "poster": "media/barbell-romanian-deadlift.jpg",
+   "model": "3d/barbell-romanian-deadlift.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/barbell-romanian-deadlift--rounded-back.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.4,
+     1.25,
+     -1.9
+    ],
+    "target": [
+     0,
+     0.86,
+     0
+    ],
+    "lens": 39
+   }
   },
   {
    "id": "barbell-overhead-press",
@@ -75,7 +147,22 @@
    ],
    "video": "media/barbell-overhead-press.mp4",
    "gif": "media/barbell-overhead-press.gif",
-   "poster": "media/barbell-overhead-press.jpg"
+   "poster": "media/barbell-overhead-press.jpg",
+   "model": "3d/barbell-overhead-press.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.4,
+     1.4,
+     3.7
+    ],
+    "target": [
+     0,
+     1.05,
+     0
+    ],
+    "lens": 35
+   }
   },
   {
    "id": "barbell-deadlift",
@@ -95,7 +182,35 @@
    ],
    "video": "media/barbell-deadlift.mp4",
    "gif": "media/barbell-deadlift.gif",
-   "poster": "media/barbell-deadlift.jpg"
+   "poster": "media/barbell-deadlift.jpg",
+   "model": "3d/barbell-deadlift.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/barbell-deadlift--rounded-back.glb"
+    },
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/barbell-deadlift--knees-in.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.6,
+     1.2,
+     1.9
+    ],
+    "target": [
+     0,
+     0.84,
+     0
+    ],
+    "lens": 39
+   }
   },
   {
    "id": "barbell-bent-over-row",
@@ -114,7 +229,29 @@
    ],
    "video": "media/barbell-bent-over-row.mp4",
    "gif": "media/barbell-bent-over-row.gif",
-   "poster": "media/barbell-bent-over-row.jpg"
+   "poster": "media/barbell-bent-over-row.jpg",
+   "model": "3d/barbell-bent-over-row.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/barbell-bent-over-row--rounded-back.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.4,
+     1.3,
+     2.3
+    ],
+    "target": [
+     0,
+     0.74,
+     0.1
+    ],
+    "lens": 42
+   }
   },
   {
    "id": "barbell-good-morning",
@@ -132,7 +269,29 @@
    ],
    "video": "media/barbell-good-morning.mp4",
    "gif": "media/barbell-good-morning.gif",
-   "poster": "media/barbell-good-morning.jpg"
+   "poster": "media/barbell-good-morning.jpg",
+   "model": "3d/barbell-good-morning.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/barbell-good-morning--rounded-back.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.0,
+     1.35,
+     -2.6
+    ],
+    "target": [
+     0,
+     0.84,
+     0
+    ],
+    "lens": 38
+   }
   },
   {
    "id": "barbell-hip-thrust",
@@ -150,7 +309,29 @@
    ],
    "video": "media/barbell-hip-thrust.mp4",
    "gif": "media/barbell-hip-thrust.gif",
-   "poster": "media/barbell-hip-thrust.jpg"
+   "poster": "media/barbell-hip-thrust.jpg",
+   "model": "3d/barbell-hip-thrust.glb",
+   "mistakes": [
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/barbell-hip-thrust--knees-in.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.2,
+     1.35,
+     2.5
+    ],
+    "target": [
+     0,
+     0.42,
+     -0.0
+    ],
+    "lens": 43
+   }
   },
   {
    "id": "barbell-curl",
@@ -167,7 +348,22 @@
    ],
    "video": "media/barbell-curl.mp4",
    "gif": "media/barbell-curl.gif",
-   "poster": "media/barbell-curl.jpg"
+   "poster": "media/barbell-curl.jpg",
+   "model": "3d/barbell-curl.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.4,
+     1.4,
+     3.7
+    ],
+    "target": [
+     0,
+     0.95,
+     0
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "barbell-upright-row",
@@ -185,7 +381,22 @@
    ],
    "video": "media/barbell-upright-row.mp4",
    "gif": "media/barbell-upright-row.gif",
-   "poster": "media/barbell-upright-row.jpg"
+   "poster": "media/barbell-upright-row.jpg",
+   "model": "3d/barbell-upright-row.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.4,
+     1.4,
+     3.7
+    ],
+    "target": [
+     0,
+     0.95,
+     0
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "barbell-skullcrusher",
@@ -201,7 +412,22 @@
    "secondary_muscles": [],
    "video": "media/barbell-skullcrusher.mp4",
    "gif": "media/barbell-skullcrusher.gif",
-   "poster": "media/barbell-skullcrusher.jpg"
+   "poster": "media/barbell-skullcrusher.jpg",
+   "model": "3d/barbell-skullcrusher.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.9,
+     1.7,
+     1.9
+    ],
+    "target": [
+     0,
+     0.62,
+     -0.15
+    ],
+    "lens": 42
+   }
   },
   {
    "id": "barbell-overhead-triceps-extension",
@@ -216,7 +442,22 @@
    "secondary_muscles": [],
    "video": "media/barbell-overhead-triceps-extension.mp4",
    "gif": "media/barbell-overhead-triceps-extension.gif",
-   "poster": "media/barbell-overhead-triceps-extension.jpg"
+   "poster": "media/barbell-overhead-triceps-extension.jpg",
+   "model": "3d/barbell-overhead-triceps-extension.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.3,
+     1.45,
+     2.6
+    ],
+    "target": [
+     0,
+     1.1,
+     0
+    ],
+    "lens": 34
+   }
   },
   {
    "id": "barbell-close-grip-bench-press",
@@ -235,7 +476,22 @@
    ],
    "video": "media/barbell-close-grip-bench-press.mp4",
    "gif": "media/barbell-close-grip-bench-press.gif",
-   "poster": "media/barbell-close-grip-bench-press.jpg"
+   "poster": "media/barbell-close-grip-bench-press.jpg",
+   "model": "3d/barbell-close-grip-bench-press.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     1.75,
+     2.25,
+     3.0
+    ],
+    "target": [
+     0,
+     0.56,
+     -0.05
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "dumbbell-one-arm-row",
@@ -254,7 +510,22 @@
    ],
    "video": "media/dumbbell-one-arm-row.mp4",
    "gif": "media/dumbbell-one-arm-row.gif",
-   "poster": "media/dumbbell-one-arm-row.jpg"
+   "poster": "media/dumbbell-one-arm-row.jpg",
+   "model": "3d/dumbbell-one-arm-row.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     -3.1,
+     1.35,
+     1.9
+    ],
+    "target": [
+     0,
+     0.62,
+     0.05
+    ],
+    "lens": 46
+   }
   },
   {
    "id": "dumbbell-forward-lunge",
@@ -272,7 +543,22 @@
    ],
    "video": "media/dumbbell-forward-lunge.mp4",
    "gif": "media/dumbbell-forward-lunge.gif",
-   "poster": "media/dumbbell-forward-lunge.jpg"
+   "poster": "media/dumbbell-forward-lunge.jpg",
+   "model": "3d/dumbbell-forward-lunge.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     -3.4,
+     1.2,
+     2.0
+    ],
+    "target": [
+     0,
+     0.86,
+     0.3
+    ],
+    "lens": 39
+   }
   },
   {
    "id": "dumbbell-bench-press",
@@ -291,7 +577,29 @@
    ],
    "video": "media/dumbbell-bench-press.mp4",
    "gif": "media/dumbbell-bench-press.gif",
-   "poster": "media/dumbbell-bench-press.jpg"
+   "poster": "media/dumbbell-bench-press.jpg",
+   "model": "3d/dumbbell-bench-press.glb",
+   "mistakes": [
+    {
+     "id": "elbows-flared",
+     "name": "Elbows flared",
+     "name_es": "Codos muy abiertos",
+     "model": "3d/dumbbell-bench-press--elbows-flared.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     1.75,
+     2.25,
+     3.0
+    ],
+    "target": [
+     0,
+     0.56,
+     -0.05
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "dumbbell-fly",
@@ -309,7 +617,22 @@
    ],
    "video": "media/dumbbell-fly.mp4",
    "gif": "media/dumbbell-fly.gif",
-   "poster": "media/dumbbell-fly.jpg"
+   "poster": "media/dumbbell-fly.jpg",
+   "model": "3d/dumbbell-fly.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     1.75,
+     2.25,
+     3.0
+    ],
+    "target": [
+     0,
+     0.56,
+     -0.05
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "dumbbell-incline-press",
@@ -328,7 +651,22 @@
    ],
    "video": "media/dumbbell-incline-press.mp4",
    "gif": "media/dumbbell-incline-press.gif",
-   "poster": "media/dumbbell-incline-press.jpg"
+   "poster": "media/dumbbell-incline-press.jpg",
+   "model": "3d/dumbbell-incline-press.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.5,
+     1.6,
+     2.9
+    ],
+    "target": [
+     0,
+     0.8,
+     0.02
+    ],
+    "lens": 39
+   }
   },
   {
    "id": "dumbbell-shoulder-press",
@@ -345,7 +683,22 @@
    ],
    "video": "media/dumbbell-shoulder-press.mp4",
    "gif": "media/dumbbell-shoulder-press.gif",
-   "poster": "media/dumbbell-shoulder-press.jpg"
+   "poster": "media/dumbbell-shoulder-press.jpg",
+   "model": "3d/dumbbell-shoulder-press.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.4,
+     1.4,
+     3.7
+    ],
+    "target": [
+     0,
+     1.05,
+     0
+    ],
+    "lens": 35
+   }
   },
   {
    "id": "dumbbell-lateral-raise",
@@ -362,7 +715,22 @@
    ],
    "video": "media/dumbbell-lateral-raise.mp4",
    "gif": "media/dumbbell-lateral-raise.gif",
-   "poster": "media/dumbbell-lateral-raise.jpg"
+   "poster": "media/dumbbell-lateral-raise.jpg",
+   "model": "3d/dumbbell-lateral-raise.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.4,
+     1.4,
+     3.7
+    ],
+    "target": [
+     0,
+     0.95,
+     0
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "dumbbell-front-raise",
@@ -377,7 +745,22 @@
    "secondary_muscles": [],
    "video": "media/dumbbell-front-raise.mp4",
    "gif": "media/dumbbell-front-raise.gif",
-   "poster": "media/dumbbell-front-raise.jpg"
+   "poster": "media/dumbbell-front-raise.jpg",
+   "model": "3d/dumbbell-front-raise.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.0,
+     1.35,
+     3.2
+    ],
+    "target": [
+     0,
+     1.0,
+     0.1
+    ],
+    "lens": 37
+   }
   },
   {
    "id": "dumbbell-rear-delt-fly",
@@ -395,7 +778,22 @@
    ],
    "video": "media/dumbbell-rear-delt-fly.mp4",
    "gif": "media/dumbbell-rear-delt-fly.gif",
-   "poster": "media/dumbbell-rear-delt-fly.jpg"
+   "poster": "media/dumbbell-rear-delt-fly.jpg",
+   "model": "3d/dumbbell-rear-delt-fly.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.2,
+     1.5,
+     3.4
+    ],
+    "target": [
+     0,
+     0.78,
+     0.1
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "dumbbell-curl",
@@ -412,7 +810,22 @@
    ],
    "video": "media/dumbbell-curl.mp4",
    "gif": "media/dumbbell-curl.gif",
-   "poster": "media/dumbbell-curl.jpg"
+   "poster": "media/dumbbell-curl.jpg",
+   "model": "3d/dumbbell-curl.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.4,
+     1.4,
+     3.7
+    ],
+    "target": [
+     0,
+     0.95,
+     0
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "dumbbell-hammer-curl",
@@ -429,7 +842,22 @@
    ],
    "video": "media/dumbbell-hammer-curl.mp4",
    "gif": "media/dumbbell-hammer-curl.gif",
-   "poster": "media/dumbbell-hammer-curl.jpg"
+   "poster": "media/dumbbell-hammer-curl.jpg",
+   "model": "3d/dumbbell-hammer-curl.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.4,
+     1.4,
+     3.7
+    ],
+    "target": [
+     0,
+     0.95,
+     0
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "dumbbell-goblet-squat",
@@ -447,7 +875,35 @@
    ],
    "video": "media/dumbbell-goblet-squat.mp4",
    "gif": "media/dumbbell-goblet-squat.gif",
-   "poster": "media/dumbbell-goblet-squat.jpg"
+   "poster": "media/dumbbell-goblet-squat.jpg",
+   "model": "3d/dumbbell-goblet-squat.glb",
+   "mistakes": [
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/dumbbell-goblet-squat--knees-in.glb"
+    },
+    {
+     "id": "heels-up",
+     "name": "Heels lifting",
+     "name_es": "Talones levantados",
+     "model": "3d/dumbbell-goblet-squat--heels-up.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.7,
+     1.35,
+     3.4
+    ],
+    "target": [
+     0,
+     0.86,
+     0
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "dumbbell-sumo-squat",
@@ -465,7 +921,29 @@
    ],
    "video": "media/dumbbell-sumo-squat.mp4",
    "gif": "media/dumbbell-sumo-squat.gif",
-   "poster": "media/dumbbell-sumo-squat.jpg"
+   "poster": "media/dumbbell-sumo-squat.jpg",
+   "model": "3d/dumbbell-sumo-squat.glb",
+   "mistakes": [
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/dumbbell-sumo-squat--knees-in.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.2,
+     1.3,
+     3.7
+    ],
+    "target": [
+     0,
+     0.84,
+     0
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "dumbbell-romanian-deadlift",
@@ -483,7 +961,29 @@
    ],
    "video": "media/dumbbell-romanian-deadlift.mp4",
    "gif": "media/dumbbell-romanian-deadlift.gif",
-   "poster": "media/dumbbell-romanian-deadlift.jpg"
+   "poster": "media/dumbbell-romanian-deadlift.jpg",
+   "model": "3d/dumbbell-romanian-deadlift.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/dumbbell-romanian-deadlift--rounded-back.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.4,
+     1.25,
+     -1.9
+    ],
+    "target": [
+     0,
+     0.86,
+     0
+    ],
+    "lens": 39
+   }
   },
   {
    "id": "dumbbell-bent-over-row",
@@ -501,7 +1001,29 @@
    ],
    "video": "media/dumbbell-bent-over-row.mp4",
    "gif": "media/dumbbell-bent-over-row.gif",
-   "poster": "media/dumbbell-bent-over-row.jpg"
+   "poster": "media/dumbbell-bent-over-row.jpg",
+   "model": "3d/dumbbell-bent-over-row.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/dumbbell-bent-over-row--rounded-back.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.4,
+     1.3,
+     2.3
+    ],
+    "target": [
+     0,
+     0.74,
+     0.1
+    ],
+    "lens": 42
+   }
   },
   {
    "id": "dumbbell-shrug",
@@ -516,7 +1038,22 @@
    "secondary_muscles": [],
    "video": "media/dumbbell-shrug.mp4",
    "gif": "media/dumbbell-shrug.gif",
-   "poster": "media/dumbbell-shrug.jpg"
+   "poster": "media/dumbbell-shrug.jpg",
+   "model": "3d/dumbbell-shrug.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.3,
+     1.45,
+     -3.8
+    ],
+    "target": [
+     0,
+     0.98,
+     0
+    ],
+    "lens": 37
+   }
   },
   {
    "id": "dumbbell-calf-raise",
@@ -531,7 +1068,22 @@
    "secondary_muscles": [],
    "video": "media/dumbbell-calf-raise.mp4",
    "gif": "media/dumbbell-calf-raise.gif",
-   "poster": "media/dumbbell-calf-raise.jpg"
+   "poster": "media/dumbbell-calf-raise.jpg",
+   "model": "3d/dumbbell-calf-raise.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.3,
+     1.45,
+     -3.8
+    ],
+    "target": [
+     0,
+     0.98,
+     0
+    ],
+    "lens": 37
+   }
   },
   {
    "id": "dumbbell-reverse-lunge",
@@ -549,7 +1101,22 @@
    ],
    "video": "media/dumbbell-reverse-lunge.mp4",
    "gif": "media/dumbbell-reverse-lunge.gif",
-   "poster": "media/dumbbell-reverse-lunge.jpg"
+   "poster": "media/dumbbell-reverse-lunge.jpg",
+   "model": "3d/dumbbell-reverse-lunge.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.4,
+     1.2,
+     2.0
+    ],
+    "target": [
+     0,
+     0.88,
+     -0.2
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "dumbbell-bulgarian-split-squat",
@@ -568,7 +1135,22 @@
    ],
    "video": "media/dumbbell-bulgarian-split-squat.mp4",
    "gif": "media/dumbbell-bulgarian-split-squat.gif",
-   "poster": "media/dumbbell-bulgarian-split-squat.jpg"
+   "poster": "media/dumbbell-bulgarian-split-squat.jpg",
+   "model": "3d/dumbbell-bulgarian-split-squat.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.6,
+     1.25,
+     1.8
+    ],
+    "target": [
+     0,
+     0.84,
+     -0.22
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "front-plank",
@@ -583,7 +1165,35 @@
    ],
    "video": "media/front-plank.mp4",
    "gif": "media/front-plank.gif",
-   "poster": "media/front-plank.jpg"
+   "poster": "media/front-plank.jpg",
+   "model": "3d/front-plank.glb",
+   "mistakes": [
+    {
+     "id": "hips-sag",
+     "name": "Hips sagging",
+     "name_es": "Cadera hundida",
+     "model": "3d/front-plank--hips-sag.glb"
+    },
+    {
+     "id": "hips-high",
+     "name": "Hips too high",
+     "name_es": "Cadera muy alta",
+     "model": "3d/front-plank--hips-high.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.9,
+     0.95,
+     1.9
+    ],
+    "target": [
+     0,
+     0.22,
+     -0.12
+    ],
+    "lens": 50
+   }
   },
   {
    "id": "pull-up",
@@ -600,7 +1210,22 @@
    ],
    "video": "media/pull-up.mp4",
    "gif": "media/pull-up.gif",
-   "poster": "media/pull-up.jpg"
+   "poster": "media/pull-up.jpg",
+   "model": "3d/pull-up.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.3,
+     1.6,
+     -3.9
+    ],
+    "target": [
+     0,
+     1.22,
+     0
+    ],
+    "lens": 33
+   }
   },
   {
    "id": "chin-up",
@@ -616,7 +1241,22 @@
    "secondary_muscles": [],
    "video": "media/chin-up.mp4",
    "gif": "media/chin-up.gif",
-   "poster": "media/chin-up.jpg"
+   "poster": "media/chin-up.jpg",
+   "model": "3d/chin-up.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.6,
+     1.6,
+     3.7
+    ],
+    "target": [
+     0,
+     1.22,
+     0
+    ],
+    "lens": 33
+   }
   },
   {
    "id": "hanging-knee-raise",
@@ -633,7 +1273,22 @@
    ],
    "video": "media/hanging-knee-raise.mp4",
    "gif": "media/hanging-knee-raise.gif",
-   "poster": "media/hanging-knee-raise.jpg"
+   "poster": "media/hanging-knee-raise.jpg",
+   "model": "3d/hanging-knee-raise.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.9,
+     1.6,
+     3.5
+    ],
+    "target": [
+     0,
+     1.22,
+     0
+    ],
+    "lens": 33
+   }
   },
   {
    "id": "bodyweight-squat",
@@ -649,7 +1304,35 @@
    ],
    "video": "media/bodyweight-squat.mp4",
    "gif": "media/bodyweight-squat.gif",
-   "poster": "media/bodyweight-squat.jpg"
+   "poster": "media/bodyweight-squat.jpg",
+   "model": "3d/bodyweight-squat.glb",
+   "mistakes": [
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/bodyweight-squat--knees-in.glb"
+    },
+    {
+     "id": "heels-up",
+     "name": "Heels lifting",
+     "name_es": "Talones levantados",
+     "model": "3d/bodyweight-squat--heels-up.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.0,
+     1.3,
+     3.1
+    ],
+    "target": [
+     0,
+     0.86,
+     0.05
+    ],
+    "lens": 40
+   }
   },
   {
    "id": "push-up",
@@ -665,7 +1348,35 @@
    ],
    "video": "media/push-up.mp4",
    "gif": "media/push-up.gif",
-   "poster": "media/push-up.jpg"
+   "poster": "media/push-up.jpg",
+   "model": "3d/push-up.glb",
+   "mistakes": [
+    {
+     "id": "hips-sag",
+     "name": "Hips sagging",
+     "name_es": "Cadera hundida",
+     "model": "3d/push-up--hips-sag.glb"
+    },
+    {
+     "id": "hips-high",
+     "name": "Hips too high",
+     "name_es": "Cadera muy alta",
+     "model": "3d/push-up--hips-high.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.9,
+     1.15,
+     2.2
+    ],
+    "target": [
+     0,
+     0.28,
+     -0.12
+    ],
+    "lens": 46
+   }
   },
   {
    "id": "mountain-climber",
@@ -681,7 +1392,22 @@
    ],
    "video": "media/mountain-climber.mp4",
    "gif": "media/mountain-climber.gif",
-   "poster": "media/mountain-climber.jpg"
+   "poster": "media/mountain-climber.jpg",
+   "model": "3d/mountain-climber.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     -2.9,
+     1.05,
+     2.0
+    ],
+    "target": [
+     0,
+     0.3,
+     -0.12
+    ],
+    "lens": 46
+   }
   },
   {
    "id": "superman",
@@ -697,7 +1423,22 @@
    ],
    "video": "media/superman.mp4",
    "gif": "media/superman.gif",
-   "poster": "media/superman.jpg"
+   "poster": "media/superman.jpg",
+   "model": "3d/superman.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.0,
+     1.0,
+     1.7
+    ],
+    "target": [
+     0,
+     0.2,
+     0.05
+    ],
+    "lens": 44
+   }
   },
   {
    "id": "reach-crunch",
@@ -710,7 +1451,22 @@
    "secondary_muscles": [],
    "video": "media/reach-crunch.mp4",
    "gif": "media/reach-crunch.gif",
-   "poster": "media/reach-crunch.jpg"
+   "poster": "media/reach-crunch.jpg",
+   "model": "3d/reach-crunch.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.0,
+     1.1,
+     1.7
+    ],
+    "target": [
+     0,
+     0.26,
+     -0.05
+    ],
+    "lens": 45
+   }
   },
   {
    "id": "lying-leg-raise",
@@ -725,7 +1481,22 @@
    ],
    "video": "media/lying-leg-raise.mp4",
    "gif": "media/lying-leg-raise.gif",
-   "poster": "media/lying-leg-raise.jpg"
+   "poster": "media/lying-leg-raise.jpg",
+   "model": "3d/lying-leg-raise.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.2,
+     1.25,
+     1.7
+    ],
+    "target": [
+     0,
+     0.42,
+     0.02
+    ],
+    "lens": 41
+   }
   },
   {
    "id": "glute-bridge",
@@ -740,7 +1511,29 @@
    ],
    "video": "media/glute-bridge.mp4",
    "gif": "media/glute-bridge.gif",
-   "poster": "media/glute-bridge.jpg"
+   "poster": "media/glute-bridge.jpg",
+   "model": "3d/glute-bridge.glb",
+   "mistakes": [
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/glute-bridge--knees-in.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.0,
+     1.05,
+     1.8
+    ],
+    "target": [
+     0,
+     0.27,
+     -0.0
+    ],
+    "lens": 45
+   }
   },
   {
    "id": "bench-dip",
@@ -758,7 +1551,586 @@
    ],
    "video": "media/bench-dip.mp4",
    "gif": "media/bench-dip.gif",
-   "poster": "media/bench-dip.jpg"
+   "poster": "media/bench-dip.jpg",
+   "model": "3d/bench-dip.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.5,
+     1.25,
+     2.1
+    ],
+    "target": [
+     0,
+     0.55,
+     0.3
+    ],
+    "lens": 42
+   }
+  },
+  {
+   "id": "wide-grip-pull-up",
+   "name": "Wide-Grip Pull-Up",
+   "name_es": "Dominadas agarre ancho",
+   "equipment": [
+    "pull-up bar"
+   ],
+   "primary_muscles": [
+    "back"
+   ],
+   "secondary_muscles": [
+    "biceps",
+    "rear shoulders"
+   ],
+   "video": "media/wide-grip-pull-up.mp4",
+   "gif": "media/wide-grip-pull-up.gif",
+   "poster": "media/wide-grip-pull-up.jpg",
+   "model": "3d/wide-grip-pull-up.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.3,
+     1.6,
+     -3.9
+    ],
+    "target": [
+     0,
+     1.22,
+     0
+    ],
+    "lens": 33
+   }
+  },
+  {
+   "id": "dead-hang",
+   "name": "Dead Hang",
+   "name_es": "Colgarse de la barra",
+   "equipment": [
+    "pull-up bar"
+   ],
+   "primary_muscles": [
+    "forearms"
+   ],
+   "secondary_muscles": [
+    "back"
+   ],
+   "video": "media/dead-hang.mp4",
+   "gif": "media/dead-hang.gif",
+   "poster": "media/dead-hang.jpg",
+   "model": "3d/dead-hang.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.9,
+     1.6,
+     3.5
+    ],
+    "target": [
+     0,
+     1.22,
+     0
+    ],
+    "lens": 33
+   }
+  },
+  {
+   "id": "hanging-leg-raise",
+   "name": "Hanging Leg Raise",
+   "name_es": "Elevación de piernas colgado",
+   "equipment": [
+    "pull-up bar"
+   ],
+   "primary_muscles": [
+    "abs"
+   ],
+   "secondary_muscles": [
+    "quadriceps"
+   ],
+   "video": "media/hanging-leg-raise.mp4",
+   "gif": "media/hanging-leg-raise.gif",
+   "poster": "media/hanging-leg-raise.jpg",
+   "model": "3d/hanging-leg-raise.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.4,
+     1.6,
+     2.9
+    ],
+    "target": [
+     0,
+     1.22,
+     0.1
+    ],
+    "lens": 33
+   }
+  },
+  {
+   "id": "diamond-push-up",
+   "name": "Diamond Push-Up",
+   "name_es": "Flexiones diamante",
+   "equipment": [],
+   "primary_muscles": [
+    "triceps"
+   ],
+   "secondary_muscles": [
+    "chest",
+    "shoulders"
+   ],
+   "video": "media/diamond-push-up.mp4",
+   "gif": "media/diamond-push-up.gif",
+   "poster": "media/diamond-push-up.jpg",
+   "model": "3d/diamond-push-up.glb",
+   "mistakes": [
+    {
+     "id": "hips-sag",
+     "name": "Hips sagging",
+     "name_es": "Cadera hundida",
+     "model": "3d/diamond-push-up--hips-sag.glb"
+    },
+    {
+     "id": "hips-high",
+     "name": "Hips too high",
+     "name_es": "Cadera muy alta",
+     "model": "3d/diamond-push-up--hips-high.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.9,
+     1.15,
+     2.2
+    ],
+    "target": [
+     0,
+     0.28,
+     -0.12
+    ],
+    "lens": 46
+   }
+  },
+  {
+   "id": "wide-push-up",
+   "name": "Wide Push-Up",
+   "name_es": "Flexiones abiertas",
+   "equipment": [],
+   "primary_muscles": [
+    "chest"
+   ],
+   "secondary_muscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "video": "media/wide-push-up.mp4",
+   "gif": "media/wide-push-up.gif",
+   "poster": "media/wide-push-up.jpg",
+   "model": "3d/wide-push-up.glb",
+   "mistakes": [
+    {
+     "id": "hips-sag",
+     "name": "Hips sagging",
+     "name_es": "Cadera hundida",
+     "model": "3d/wide-push-up--hips-sag.glb"
+    },
+    {
+     "id": "hips-high",
+     "name": "Hips too high",
+     "name_es": "Cadera muy alta",
+     "model": "3d/wide-push-up--hips-high.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.9,
+     1.15,
+     2.2
+    ],
+    "target": [
+     0,
+     0.28,
+     -0.12
+    ],
+    "lens": 46
+   }
+  },
+  {
+   "id": "barbell-sumo-deadlift",
+   "name": "Barbell Sumo Deadlift",
+   "name_es": "Peso muerto sumo",
+   "equipment": [
+    "barbell"
+   ],
+   "primary_muscles": [
+    "glutes",
+    "quadriceps"
+   ],
+   "secondary_muscles": [
+    "hamstrings",
+    "adductors",
+    "lower back"
+   ],
+   "video": "media/barbell-sumo-deadlift.mp4",
+   "gif": "media/barbell-sumo-deadlift.gif",
+   "poster": "media/barbell-sumo-deadlift.jpg",
+   "model": "3d/barbell-sumo-deadlift.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/barbell-sumo-deadlift--rounded-back.glb"
+    },
+    {
+     "id": "knees-in",
+     "name": "Knees falling in",
+     "name_es": "Rodillas hacia dentro",
+     "model": "3d/barbell-sumo-deadlift--knees-in.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     2.6,
+     1.25,
+     3.3
+    ],
+    "target": [
+     0,
+     0.84,
+     0
+    ],
+    "lens": 39
+   }
+  },
+  {
+   "id": "barbell-calf-raise",
+   "name": "Barbell Calf Raise",
+   "name_es": "Elevación de talones con barra",
+   "equipment": [
+    "barbell",
+    "rack"
+   ],
+   "primary_muscles": [
+    "calves"
+   ],
+   "secondary_muscles": [],
+   "video": "media/barbell-calf-raise.mp4",
+   "gif": "media/barbell-calf-raise.gif",
+   "poster": "media/barbell-calf-raise.jpg",
+   "model": "3d/barbell-calf-raise.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.6,
+     1.4,
+     -3.6
+    ],
+    "target": [
+     0,
+     0.94,
+     0
+    ],
+    "lens": 37
+   }
+  },
+  {
+   "id": "barbell-split-squat",
+   "name": "Barbell Split Squat",
+   "name_es": "Sentadilla dividida con barra",
+   "equipment": [
+    "barbell",
+    "rack"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/barbell-split-squat.mp4",
+   "gif": "media/barbell-split-squat.gif",
+   "poster": "media/barbell-split-squat.jpg",
+   "model": "3d/barbell-split-squat.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.5,
+     1.25,
+     2.0
+    ],
+    "target": [
+     0,
+     0.86,
+     -0.0
+    ],
+    "lens": 40
+   }
+  },
+  {
+   "id": "dumbbell-split-squat",
+   "name": "Dumbbell Split Squat",
+   "name_es": "Sentadilla dividida con mancuernas",
+   "equipment": [
+    "dumbbell"
+   ],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "hamstrings"
+   ],
+   "video": "media/dumbbell-split-squat.mp4",
+   "gif": "media/dumbbell-split-squat.gif",
+   "poster": "media/dumbbell-split-squat.jpg",
+   "model": "3d/dumbbell-split-squat.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.5,
+     1.25,
+     2.0
+    ],
+    "target": [
+     0,
+     0.86,
+     -0.0
+    ],
+    "lens": 40
+   }
+  },
+  {
+   "id": "dumbbell-pullover",
+   "name": "Dumbbell Pullover",
+   "name_es": "Pullover con mancuerna",
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "primary_muscles": [
+    "back",
+    "chest"
+   ],
+   "secondary_muscles": [
+    "triceps"
+   ],
+   "video": "media/dumbbell-pullover.mp4",
+   "gif": "media/dumbbell-pullover.gif",
+   "poster": "media/dumbbell-pullover.jpg",
+   "model": "3d/dumbbell-pullover.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.9,
+     1.7,
+     1.9
+    ],
+    "target": [
+     0,
+     0.62,
+     -0.15
+    ],
+    "lens": 40
+   }
+  },
+  {
+   "id": "single-leg-romanian-deadlift",
+   "name": "Single-Leg Romanian Deadlift",
+   "name_es": "Rumano a una pierna",
+   "equipment": [],
+   "primary_muscles": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "lower back"
+   ],
+   "video": "media/single-leg-romanian-deadlift.mp4",
+   "gif": "media/single-leg-romanian-deadlift.gif",
+   "poster": "media/single-leg-romanian-deadlift.jpg",
+   "model": "3d/single-leg-romanian-deadlift.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.7,
+     1.25,
+     1.5
+    ],
+    "target": [
+     0,
+     0.84,
+     -0.05
+    ],
+    "lens": 40
+   }
+  },
+  {
+   "id": "wall-sit",
+   "name": "Wall Sit",
+   "name_es": "Sentadilla en pared",
+   "equipment": [],
+   "primary_muscles": [
+    "quadriceps"
+   ],
+   "secondary_muscles": [
+    "glutes"
+   ],
+   "video": "media/wall-sit.mp4",
+   "gif": "media/wall-sit.gif",
+   "poster": "media/wall-sit.jpg",
+   "model": "3d/wall-sit.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.0,
+     1.35,
+     2.9
+    ],
+    "target": [
+     0,
+     0.74,
+     0
+    ],
+    "lens": 41
+   }
+  },
+  {
+   "id": "bird-dog",
+   "name": "Bird Dog",
+   "name_es": "Bird dog",
+   "equipment": [],
+   "primary_muscles": [
+    "lower back",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "abs",
+    "shoulders"
+   ],
+   "video": "media/bird-dog.mp4",
+   "gif": "media/bird-dog.gif",
+   "poster": "media/bird-dog.jpg",
+   "model": "3d/bird-dog.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     3.1,
+     1.15,
+     1.7
+    ],
+    "target": [
+     0,
+     0.36,
+     -0.15
+    ],
+    "lens": 43
+   }
+  },
+  {
+   "id": "barbell-incline-bench-press",
+   "name": "Barbell Incline Bench Press",
+   "name_es": "Press inclinado con barra",
+   "equipment": [
+    "barbell",
+    "incline bench"
+   ],
+   "primary_muscles": [
+    "chest"
+   ],
+   "secondary_muscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "video": "media/barbell-incline-bench-press.mp4",
+   "gif": "media/barbell-incline-bench-press.gif",
+   "poster": "media/barbell-incline-bench-press.jpg",
+   "model": "3d/barbell-incline-bench-press.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     2.5,
+     1.6,
+     2.9
+    ],
+    "target": [
+     0,
+     0.8,
+     0.02
+    ],
+    "lens": 39
+   }
+  },
+  {
+   "id": "kettlebell-swing",
+   "name": "Kettlebell Swing",
+   "name_es": "Swing con kettlebell",
+   "equipment": [
+    "kettlebell"
+   ],
+   "primary_muscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary_muscles": [
+    "lower back",
+    "shoulders"
+   ],
+   "video": "media/kettlebell-swing.mp4",
+   "gif": "media/kettlebell-swing.gif",
+   "poster": "media/kettlebell-swing.jpg",
+   "model": "3d/kettlebell-swing.glb",
+   "mistakes": [
+    {
+     "id": "rounded-back",
+     "name": "Rounded back",
+     "name_es": "Espalda redondeada",
+     "model": "3d/kettlebell-swing--rounded-back.glb"
+    }
+   ],
+   "camera": {
+    "position": [
+     3.7,
+     1.2,
+     2.0
+    ],
+    "target": [
+     0,
+     0.88,
+     0.1
+    ],
+    "lens": 39
+   }
+  },
+  {
+   "id": "lateral-lunge",
+   "name": "Lateral Lunge",
+   "name_es": "Zancada lateral",
+   "equipment": [],
+   "primary_muscles": [
+    "quadriceps",
+    "glutes"
+   ],
+   "secondary_muscles": [
+    "adductors"
+   ],
+   "video": "media/lateral-lunge.mp4",
+   "gif": "media/lateral-lunge.gif",
+   "poster": "media/lateral-lunge.jpg",
+   "model": "3d/lateral-lunge.glb",
+   "mistakes": [],
+   "camera": {
+    "position": [
+     1.6,
+     1.3,
+     4.0
+    ],
+    "target": [
+     -0.2,
+     0.86,
+     0
+    ],
+    "lens": 39
+   }
   }
  ]
 }
